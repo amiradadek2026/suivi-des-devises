@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "montant": 100.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0975,
+    "resultat": 109.75
+  },
+  {
+    "montant": 20.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0975,
+    "resultat": 21.95
+  },
+  {
+    "montant": 20.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0975,
+    "resultat": 21.95
+  },
+  {
+    "montant": 100.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0975,
+    "resultat": 109.75
+  },
+  {
+    "montant": 100.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0957,
+    "resultat": 109.57
+  },
+  {
+    "montant": 100.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0957,
+    "resultat": 109.57
+  },
+  {
+    "montant": 100.0,
+    "devise_depart": "EUR",
+    "devise_arrivee": "USD",
+    "taux": 1.0969,
+    "resultat": 109.69
+  },
+  {
+    "devise1": "EUR",
+    "devise2": "USD",
+    "montant": 100.0,
+    "taux": 1.0969,
+    "resultat": 109.69
+  },
+  {
+    "devise1": "EUR",
+    "devise2": "USD",
+    "montant": 100.0,
+    "taux": 1.0969,
+    "resultat": 109.69
+  }
+]
