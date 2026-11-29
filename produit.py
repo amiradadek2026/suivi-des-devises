@@ -1,3 +1,4 @@
+# Programme principal : convertisseur de devises
 import api
 import donnees
 import calculs
